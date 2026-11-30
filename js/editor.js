@@ -159,7 +159,7 @@ function renderEditor() {
             <div style="display:flex; align-items:center; gap:5px; margin-left:auto; margin-right:10px;">
                 <div class="editor-field" style="flex-direction:row; align-items:center; gap:6px; padding:2px 6px; background:var(--bg); border:1px solid var(--border);">
                     <label data-editor-i18n="Scatter" style="font-size:0.6rem; color:var(--text-light); font-weight:800; text-transform:uppercase;"></label>
-                    <input type="number" inputmode="decimal" 
+                    <input type="number" 
                            value="${currentScatter}" 
                            step="0.5" min="0" max="${maxScatter}"
                            style="width:40px; text-align:center; font-weight:bold; color:var(--primary); font-size:0.9rem;"
@@ -231,33 +231,33 @@ function renderEditor() {
                 <div class="editor-grid">
                     <div class="editor-field">
                         <div class="field-header"><label data-editor-i18n="Speed"></label><span class="range-hint">0-10</span></div>
-                        <input type="number" inputmode="decimal" id="inp-speed-${stepIndex}-${optIndex}" value="${speed}" step="0.5" min="0" max="10"
+                        <input type="number" id="inp-speed-${stepIndex}-${optIndex}" value="${speed}" step="0.5" min="0" max="10"
                             onchange="window.handleEditorInput(${stepIndex}, ${optIndex}, 7, this.value)">
                     </div>
                     <div class="editor-field">
                         <div class="field-header"><label data-editor-i18n="Spin"></label><span class="range-hint" id="lbl-spin-${stepIndex}-${optIndex}" data-editor-i18n="Max {number}" data-value="${currentMaxSpin}"></span></div>
-                        <input type="number" inputmode="decimal" id="inp-spin-${stepIndex}-${optIndex}" value="${spin}" step="0.5" min="0" max="${currentMaxSpin}"
+                        <input type="number" id="inp-spin-${stepIndex}-${optIndex}" value="${spin}" step="0.5" min="0" max="${currentMaxSpin}"
                             style="${spinStyle}"
                             oninput="window.handleEditorInput(${stepIndex}, ${optIndex}, 8, this.value)">
                     </div>
                     <div class="editor-field">
                         <div class="field-header"><label data-editor-i18n="Height"></label><span class="range-hint">-50/100</span></div>
-                        <input type="number" inputmode="decimal" value="${ballParams[2]}" step="1" min="-50" max="100"
+                        <input type="number" value="${ballParams[2]}" step="1" min="-50" max="100"
                             oninput="window.handleEditorInput(${stepIndex}, ${optIndex}, 2, this.value)">
                     </div>
                     <div class="editor-field">
                         <div class="field-header"><label data-editor-i18n="Drop"></label><span class="range-hint" data-editor-i18n="L/R"></span></div>
-                        <input type="number" inputmode="decimal" value="${ballParams[3]}" step="0.5" min="-10" max="10"
+                        <input type="number" value="${ballParams[3]}" step="0.5" min="-10" max="10"
                             onchange="window.handleEditorInput(${stepIndex}, ${optIndex}, 3, this.value)">
                     </div>
                     <div class="editor-field">
                         <div class="field-header"><label data-editor-i18n="BPM"></label><span class="range-hint">30-90</span></div>
-                        <input type="number" inputmode="decimal" value="${bpmValue}" step="1" min="30" max="90"
+                        <input type="number" value="${bpmValue}" step="1" min="30" max="90"
                             oninput="window.handleEditorInput(${stepIndex}, ${optIndex}, 4, this.value)">
                     </div>
                     <div class="editor-field">
                         <div class="field-header"><label data-editor-i18n="Reps"></label><span class="range-hint">#</span></div>
-                        <input type="number" inputmode="decimal" value="${ballParams[5]}" step="1" min="1" max="100"
+                        <input type="number" value="${ballParams[5]}" step="1" min="1" max="100"
                             oninput="window.handleEditorInput(${stepIndex}, ${optIndex}, 5, this.value)">
                     </div>
                 </div>`;
